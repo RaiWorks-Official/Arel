@@ -3,7 +3,7 @@ local Repo = "https://raw.githubusercontent.com/RaiWorks-Official/Arel/main/Game
 
 local Supported = {
     ["Snipe For Animals"] = {
-        Id = 3101667897,
+        Id = 134649509355224,
         File = "SFA.luau",
     },
 }
